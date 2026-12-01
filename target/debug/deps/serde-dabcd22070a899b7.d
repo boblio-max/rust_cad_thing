@@ -1,0 +1,14 @@
+C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\deps\serde-dabcd22070a899b7.d: C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\build\serde-327ed0beb04bd6a9\out/private.rs
+
+C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\deps\libserde-dabcd22070a899b7.rlib: C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\build\serde-327ed0beb04bd6a9\out/private.rs
+
+C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\deps\libserde-dabcd22070a899b7.rmeta: C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\build\serde-327ed0beb04bd6a9\out/private.rs
+
+C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\smile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\build\serde-327ed0beb04bd6a9\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\smile\\OneDrive\\Documents\\GitHub\\rust_cad_thing\\target\\debug\\build\\serde-327ed0beb04bd6a9\\out

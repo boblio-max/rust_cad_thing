@@ -1,0 +1,1 @@
+C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\target\debug\server.exe: C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\protocol\src\lib.rs C:\Users\smile\OneDrive\Documents\GitHub\rust_cad_thing\server\src\main.rs
