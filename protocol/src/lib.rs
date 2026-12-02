@@ -41,13 +41,7 @@ impl MeshController {
     }
 
     pub fn mesh_header_to_string(&self) -> String {
-        format!(
-            "MeshHeader {{ vertex_count: {}, index_count: {}, version: {}, magic: {} }}",
-            self.header.vertex_count,
-            self.header.index_count,
-            self.header.version,
-            self.header.magic
-        )
+        format!("MeshHeader {{ vertex_count: {}, index_count: {}, version: {}, magic: {} }}",self.header.vertex_count,self.header.index_count,self.header.version,self.header.magic);   
     }
 
     pub fn vertex_to_string(vertex: &Vertex) -> String {

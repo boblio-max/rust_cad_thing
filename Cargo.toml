@@ -1,7 +1,8 @@
 [workspace]
 members = [
     "protocol",
-    "server"
+    "server",
+    "load_obj",
 ]
 resolver = "2"
 

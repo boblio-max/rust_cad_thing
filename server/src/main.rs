@@ -1,18 +1,70 @@
+use std::sync::Arc;
+use axum::{routing::get, Router, Json, extract::Query};
+use serde::Deserialize;
 use protocol::*;
-fn main() -> Result<(), serde_json::Error> {
-    let mut mesh_header = MeshController::new();
-    mesh_header.mesh_header(100, 200);
-    let vertex = mesh_header.vertex([0.0, 0.0, 0.0], [0.0, 1.0, 0.0]);
-    println!("Mesh header: {}", mesh_header.mesh_header_to_string());
-    println!("Vertex: {}", MeshController::vertex_to_string(&vertex));
-    let json = mesh_header.serialize(&vertex)?;
-    println!("JSON Vertex Serialized: {}", json);
-    println!("");
-    let json_header = mesh_header.serialize(&mesh_header.header)?;
-    println!("JSON Header Serialized: {}", json_header);
+use load_obj::*;
 
-    let deserialized_vertex = mesh_header.deserialize(&json)?;
-    println!("Deserialized Vertex: {}", MeshController::vertex_to_string(&deserialized_vertex));
-    
-    Ok(())
+// Simple test route that returns a static string
+async fn root() -> &'static str {
+    "Hello, World!"
+}
+
+#[derive(Deserialize)]
+struct ModelQuery {
+    path: String,
+}
+
+#[derive(Deserialize)]
+struct MeshResponse {
+    header: MeshHeader,
+    vertex: Vec<Vertex>,
+}
+// Parses the model and returns the mesh header as JSON
+async fn get_mesh(Query(model_query): Query<ModelQuery>) -> Json<MeshResponse> {
+    let meshs = load_obj::load_obj(&model_query.path).unwrap();
+    let mut vertices = Vec::new();
+
+    for models in &meshs {
+        let mesh = &models.mesh;
+        println!("Positions: {:?}", mesh.positions);
+        println!("Indices: {:?}", mesh.indices);
+
+        for i in (0..mesh.positions.len()).step_by(3) {
+            let vertex = Vertex {
+                position: [
+                    mesh.positions[i],
+                    mesh.positions[i + 1],
+                    mesh.positions[i + 2],
+                ],
+                normal: [
+                    mesh.normals[i],
+                    mesh.normals[i + 1],
+                    mesh.normals[i + 2],
+                ],
+                
+            };
+            vertices.push(vertex);
+        }
+    }
+    let header = MeshHeader {
+        vertex_count: vertices.len() as u32,
+        index_count: meshs.iter().map(|m| m.mesh.indices.len() as u32).sum(),
+        version: 1,
+        magic: 0x4D455348,
+    };
+    Json(MeshResponse { header: header, vertex: vertices })
+}
+
+// Main endpoint streaming the model data as JSON
+#[tokio::main]
+async fn main() {
+    let app = Router::new()
+        .route("/", get(root))
+        .route("/model", get(get_mesh));
+
+    let listener = tokio::net::TcpListener::bind("0.0.0.0:3000")
+        .await
+        .unwrap();
+
+    axum::serve(listener, app).await.unwrap();
 }

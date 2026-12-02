@@ -1,0 +1,1 @@
+fn(Query<ModelQuery>) -> impl Future<Output = axum::Json<MeshResponse>> {get_mesh}: Handler<_, _>
